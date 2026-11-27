@@ -1,0 +1,6 @@
+pikepdf
+pdf2docx
+pdfplumber
+openpyxl
+python-pptx
+pymupdf
